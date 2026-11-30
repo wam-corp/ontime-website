@@ -310,3 +310,148 @@ dialog.mobile-dialog[open]::backdrop {
     font-size: 0.9rem;
   }
 }
+
+/* Hero 3-Phone Trio Showcase */
+.row-sep-bottom--over {
+  z-index: 4;
+}
+
+.hero-phone-trio {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  max-width: 600px;
+  margin-inline: auto;
+  margin-bottom: -118px;
+  padding-top: 8px;
+}
+
+.hero-phone {
+  position: relative;
+  flex-shrink: 0;
+  padding: clamp(5px, 0.7vw, 8px);
+  border-radius: clamp(24px, 3vw, 38px);
+  background: linear-gradient(145deg, #2e333f 0%, #14171f 55%, #0a0c10 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.24),
+    0 0 0 1px rgba(255, 255, 255, 0.16),
+    0 28px 55px -12px rgba(17, 26, 46, 0.55);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-phone__screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 893 / 1945;
+  border-radius: clamp(19px, 2.4vw, 31px);
+  overflow: hidden;
+  background-color: #faf8f5;
+}
+
+.hero-phone--center {
+  position: relative;
+  z-index: 3;
+  width: 158px;
+}
+
+.hero-phone--left,
+.hero-phone--right {
+  position: relative;
+  z-index: 1;
+  width: 130px;
+  margin-bottom: 14px;
+  opacity: 0.98;
+}
+
+.hero-phone--left {
+  margin-right: -34px;
+  transform: rotate(-3deg) translateY(10px);
+}
+
+.hero-phone--right {
+  margin-left: -34px;
+  transform: rotate(3deg) translateY(10px);
+}
+
+@media (min-width: 480px) {
+  .hero-phone--center {
+    width: 185px;
+  }
+
+  .hero-phone--left,
+  .hero-phone--right {
+    width: 152px;
+  }
+
+  .hero-phone--left {
+    margin-right: -40px;
+  }
+
+  .hero-phone--right {
+    margin-left: -40px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-phone-trio {
+    margin-bottom: -155px;
+    padding-top: 0;
+  }
+
+  .hero-phone--center {
+    width: 196px;
+  }
+
+  .hero-phone--left,
+  .hero-phone--right {
+    width: 162px;
+    margin-bottom: 18px;
+  }
+
+  .hero-phone--left {
+    margin-right: -44px;
+  }
+
+  .hero-phone--right {
+    margin-left: -44px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-phone-trio {
+    margin-bottom: -175px;
+  }
+
+  .hero-phone--center {
+    width: 242px;
+  }
+
+  .hero-phone--left,
+  .hero-phone--right {
+    width: 198px;
+    margin-bottom: 22px;
+  }
+
+  .hero-phone--left {
+    margin-right: -50px;
+  }
+
+  .hero-phone--right {
+    margin-left: -50px;
+  }
+
+  .hero-phone--center:hover {
+    transform: translateY(-6px);
+  }
+
+  .hero-phone--left:hover {
+    transform: rotate(-2deg) translateY(2px);
+  }
+
+  .hero-phone--right:hover {
+    transform: rotate(2deg) translateY(2px);
+  }
+}
