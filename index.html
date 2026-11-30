@@ -80,7 +80,7 @@
     <section id="home" class="hero-gradient relative min-h-[100svh] overflow-hidden">
       <div class="hero-bg-pattern relative flex min-h-[100svh] items-center">
         <div class="relative z-[2] mx-auto grid max-w-[1290px] grid-cols-1 items-center gap-10 px-[25px] pt-[120px] pb-[190px] md:grid-cols-2 md:pt-[140px] md:pb-[220px]">
-          <div class="flex flex-col justify-center">
+          <div class="relative z-[5] flex flex-col justify-center">
             <span class="mb-4 inline-flex items-center gap-2 self-center rounded-full border border-white/25 bg-white/15 px-3.5 py-1 text-[13px] font-semibold tracking-wide text-white backdrop-blur-xs md:self-start">
               iOS &amp; Android · Live Attendance
             </span>
@@ -118,23 +118,45 @@
             </div>
           </div>
 
-          <div class="pt-0 md:pt-4">
-            <img
-              src="./assets/images/01-attendance-1024x576.png"
-              srcset="./assets/images/01-attendance-1024x576.png 1024w, ./assets/images/01-attendance-300x169.png 300w, ./assets/images/01-attendance-768x432.png 768w, ./assets/images/01-attendance-1536x864.png 1536w, ./assets/images/01-attendance-2048x1152.png 2048w"
-              sizes="(max-width: 1024px) 100vw, 1024px"
-              width="1024"
-              height="576"
-              alt="OnTime live team attendance overview"
-              fetchpriority="high"
-              decoding="async"
-              class="h-auto w-full rounded-2xl shadow-[0_24px_50px_-12px_rgba(17,26,46,0.45)] ring-1 ring-white/15"
-            >
+          <div class="pt-2 md:pt-4">
+            <div class="hero-phone-trio">
+              <div class="hero-phone hero-phone--left">
+                <img
+                  src="./assets/images/hero-screen-report.png"
+                  width="893"
+                  height="1945"
+                  alt="OnTime attendance records screen showing clock-in, clock-out, and working hours"
+                  decoding="async"
+                  class="hero-phone__screen"
+                >
+              </div>
+              <div class="hero-phone hero-phone--center">
+                <img
+                  src="./assets/images/hero-screen-home.png"
+                  width="893"
+                  height="1945"
+                  alt="OnTime home screen with one-tap fingerprint clock-in button"
+                  fetchpriority="high"
+                  decoding="async"
+                  class="hero-phone__screen"
+                >
+              </div>
+              <div class="hero-phone hero-phone--right">
+                <img
+                  src="./assets/images/hero-screen-dashboard.png"
+                  width="893"
+                  height="1945"
+                  alt="OnTime dashboard screen showing annual, casual, sick, and work-from-home leave balances"
+                  decoding="async"
+                  class="hero-phone__screen"
+                >
+              </div>
+            </div>
           </div>
         </div>
 
         <!-- Bottom Wave Divider -->
-        <div class="row-sep-bottom" aria-hidden="true">
+        <div class="row-sep-bottom row-sep-bottom--over" aria-hidden="true">
           <svg viewBox="0 0 1000 100" preserveAspectRatio="none" fill="#ffffff">
             <path d="M1000,50l-182.69,-45.286l-292.031,61.197l-190.875,-41.075l-143.748,28.794l-190.656,-23.63l0,70l1000,0l0,-50Z" style="opacity: 0.4"></path>
             <path d="M1000,57l-152.781,-22.589l-214.383,19.81l-159.318,-21.471l-177.44,25.875l-192.722,5.627l-103.356,-27.275l0,63.023l1000,0l0,-43Z"></path>
